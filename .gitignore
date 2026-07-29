@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# Build files
+build/
+dist/
+*.egg-info
+
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+
+# Resume folder
+resumes/
